@@ -24,6 +24,15 @@
      * Breaks down salaries by experience tiers — Entry, Mid, Senior, and Executive.
      * Useful for understanding compensation progression with experience.
 
+  * **Top Insights (Cards):**
+    * Displays top-performing metrics based on salaries:
+      * **Top Country:** Denmark
+      * **Top Company:** Quantum Computing Inc
+      * **Top Industry**: Retail
+      * **Top Skill:** Python
+      * **Top Job:** Head of AI
+      * **Top Month (Based on Jobs):** July
+
 
 # 1) Telecom Churn Analysis using Machine learning model
 
