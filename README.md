@@ -17,8 +17,8 @@
      * **Max Salary:** Highlights the highest salary recorded in the dataset.
 
    * **Salary by Skills (Bar Chart):**
-    * Compares salary contributions across top technical skills such as Python, Kubernetes, SQL, and PyTorch.
-    * Helps identify which skills command the highest pay.
+     * Compares salary contributions across top technical skills such as Python, Kubernetes, SQL, and PyTorch.
+     * Helps identify which skills command the highest pay.
 
 
 # 1) Telecom Churn Analysis using Machine learning model
