@@ -55,6 +55,11 @@
   * **Refresh Functionality:**
      * The refresh button instantly updates visuals to reflect the latest selections or filters.
 
+* **Usage:**
+  * **Business Leaders & HR Managers:**
+    * Understand which countries, companies, and roles offer the highest salaries.
+    * Benchmark compensation strategies for attracting AI talent.
+
 
 # 1) Telecom Churn Analysis using Machine learning model
 
