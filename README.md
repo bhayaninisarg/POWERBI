@@ -65,13 +65,13 @@
     * Use drillthroughs to identify regional or industry-specific insights.
 
   * **Job Seekers & Professionals:**
-   * Discover top-paying skills and roles in AI.
-   * Plan career progression based on experience-level salary growth.
+    * Discover top-paying skills and roles in AI.
+    * Plan career progression based on experience-level salary growth.
 
 
   * **Recruiters:**
-   * Identify talent hubs and salary benchmarks by country or company size.
-   * Optimize job postings and salary offers according to data insights.
+    * Identify talent hubs and salary benchmarks by country or company size.
+    * Optimize job postings and salary offers according to data insights.
 
 
 # 1) Telecom Churn Analysis using Machine learning model
