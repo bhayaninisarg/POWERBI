@@ -1,4 +1,21 @@
-                                                                                                                                                                    
+# 1) 🧠 AI Powered Job Salaries Analysis Dashboard
+* **objective:**The AI Powered Job Salaries Analysis Dashboard provides a comprehensive view of global AI job trends, salary distribution, and market insights. It allows users to explore salary patterns by skills, experience levels, industries, company sizes, and locations. Interactive filters for month and education enable customized exploration, while drillthrough functionality helps users analyze salary details at a deeper level — empowering recruiters, analysts, and job seekers with actionable insights.
+
+* **Power BI dashboard Image:**
+
+![AI Powered Job Salaries_page-0001](https://github.com/user-attachments/assets/edd74bd4-b086-4db9-824d-4395bff54c6c)
+
+* **Features:**
+ * **Key Performance Indicators (KPIs):**
+
+ * **Total Jobs:** Displays the total number of AI-related job postings.
+
+ * **Total Salaries:** Aggregated salary value across all roles.
+
+ * **Average Salary:** Shows the mean salary for all AI jobs.
+
+ * **Max Salary:** Highlights the highest salary recorded in the dataset.
+
 
 # 1) Telecom Churn Analysis using Machine learning model
 
