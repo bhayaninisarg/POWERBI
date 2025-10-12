@@ -1,5 +1,5 @@
 # 1) 🧠 AI Powered Job Salaries Analysis Dashboard
-* **objective:**The AI Powered Job Salaries Analysis Dashboard provides a comprehensive view of global AI job trends, salary distribution, and market insights. It allows users to explore salary patterns by skills, experience levels, industries, company sizes, and locations. Interactive filters for month and education enable customized exploration, while drillthrough functionality helps users analyze salary details at a deeper level — empowering recruiters, analysts, and job seekers with actionable insights.
+* **objective:** The AI Powered Job Salaries Analysis Dashboard provides a comprehensive view of global AI job trends, salary distribution, and market insights. It allows users to explore salary patterns by skills, experience levels, industries, company sizes, and locations. Interactive filters for month and education enable customized exploration, while drillthrough functionality helps users analyze salary details at a deeper level — empowering recruiters, analysts, and job seekers with actionable insights.
 
 * **Power BI dashboard Image:**
 
