@@ -53,7 +53,7 @@
       * **Monthly Salary Trends**
 
   * **Refresh Functionality:**
-   * The refresh button instantly updates visuals to reflect the latest selections or filters.
+     * The refresh button instantly updates visuals to reflect the latest selections or filters.
 
 
 # 1) Telecom Churn Analysis using Machine learning model
