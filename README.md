@@ -20,6 +20,10 @@
      * Compares salary contributions across top technical skills such as Python, Kubernetes, SQL, and PyTorch.
      * Helps identify which skills command the highest pay.
 
+  * **Salary by Experience Level (Column Chart):**
+     * Breaks down salaries by experience tiers — Entry, Mid, Senior, and Executive.
+     * Useful for understanding compensation progression with experience.
+
 
 # 1) Telecom Churn Analysis using Machine learning model
 
