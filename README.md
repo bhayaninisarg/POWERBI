@@ -44,6 +44,18 @@
     *  **Education Filter:** Focus on salary insights based on education level.
 
 
+  * **Drillthrough on Country:**
+    * Clicking on a country opens a detailed report page showing:
+      * **Top Companies by Salary in that Country**
+      * **Top Skills and Roles**
+      * **Salary and Job Count by Experience Level**
+      * **Education-wise Salary Breakdown**
+      * **Monthly Salary Trends**
+
+  * **Refresh Functionality:**
+   * The refresh button instantly updates visuals to reflect the latest selections or filters.
+
+
 # 1) Telecom Churn Analysis using Machine learning model
 
 * **objective:** This Telecom Churn Analysis Dashboard leverages machine learning to predict customer churn and uncover key factors influencing it. Using classification models, it identifies high-risk customers, enabling telecom companies to take proactive retention actions. The dashboard combines data insights and ML predictions in an interactive visual format to support smarter decision-making.
