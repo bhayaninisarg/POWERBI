@@ -6,15 +6,15 @@
 ![AI Powered Job Salaries_page-0001](https://github.com/user-attachments/assets/edd74bd4-b086-4db9-824d-4395bff54c6c)
 
 * **Features:**
- * **Key Performance Indicators (KPIs):**
+   * **Key Performance Indicators (KPIs):**
 
- * **Total Jobs:** Displays the total number of AI-related job postings.
+     * **Total Jobs:** Displays the total number of AI-related job postings.
 
- * **Total Salaries:** Aggregated salary value across all roles.
+     * **Total Salaries:** Aggregated salary value across all roles.
 
- * **Average Salary:** Shows the mean salary for all AI jobs.
+     * **Average Salary:** Shows the mean salary for all AI jobs.
 
- * **Max Salary:** Highlights the highest salary recorded in the dataset.
+     * **Max Salary:** Highlights the highest salary recorded in the dataset.
 
 
 # 1) Telecom Churn Analysis using Machine learning model
