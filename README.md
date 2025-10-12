@@ -36,6 +36,9 @@
   * **Salary by Company Size (Donut Chart):**
     * Compares total salaries across small, medium, and large organizations.
 
+  * **Salary by Location (Tree Map):**
+    * Visualizes salary distribution across countries like Denmark, USA, Switzerland, Germany, and Norway.
+
 
 # 1) Telecom Churn Analysis using Machine learning model
 
