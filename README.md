@@ -33,6 +33,9 @@
       * **Top Job:** Head of AI
       * **Top Month (Based on Jobs):** July
 
+  * **Salary by Company Size (Donut Chart):**
+    * Compares total salaries across small, medium, and large organizations.
+
 
 # 1) Telecom Churn Analysis using Machine learning model
 
