@@ -60,6 +60,19 @@
     * Understand which countries, companies, and roles offer the highest salaries.
     * Benchmark compensation strategies for attracting AI talent.
 
+  * **Data Analysts & Researchers:**
+    * Analyze skill-based salary variations and market demand for emerging technologies.
+    * Use drillthroughs to identify regional or industry-specific insights.
+
+  * **Job Seekers & Professionals:**
+   * Discover top-paying skills and roles in AI.
+   * Plan career progression based on experience-level salary growth.
+
+
+  * **Recruiters:**
+   * Identify talent hubs and salary benchmarks by country or company size.
+   * Optimize job postings and salary offers according to data insights.
+
 
 # 1) Telecom Churn Analysis using Machine learning model
 
