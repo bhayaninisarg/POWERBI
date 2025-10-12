@@ -39,6 +39,10 @@
   * **Salary by Location (Tree Map):**
     * Visualizes salary distribution across countries like Denmark, USA, Switzerland, Germany, and Norway.
 
+  * **Interactive Filters:**
+    *  **Month Filter:** Analyze trends for specific months.
+    *  **Education Filter:** Focus on salary insights based on education level.
+
 
 # 1) Telecom Churn Analysis using Machine learning model
 
